@@ -1,0 +1,15 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Models
+*.pkl
+*.joblib
+
+# Images/exports
+*.png
+*.jpg
+*.jpeg
